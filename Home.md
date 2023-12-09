@@ -1,1 +1,2 @@
-Welcome to the legislation-namibia wiki!
+# Namibian Bill template
+latest live version: none
